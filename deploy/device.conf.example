@@ -1,0 +1,4 @@
+# Device configuration for DEDatalogger (copy to Omega: /etc/Datalogger/settings/device.conf)
+# Format: key:value (one per line)
+interval:60
+deviceid:40A36BC7ECB9

@@ -1,0 +1,3 @@
+# Omega IP (used by deploy scripts: check_datalogger_responding, deploy_to_omega_*, build_and_deploy_usr_bin, etc.)
+# Use your root password when ssh/scp prompt.
+192.168.10.10

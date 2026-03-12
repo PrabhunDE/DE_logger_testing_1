@@ -1,0 +1,17 @@
+# Build and run pending_data tests (uses /tmp/datalogger_pending_test).
+# Run from server directory:  make -f Makefile.test_pending [run_test]
+
+CC = gcc
+CFLAGS = -Wall -DTEST_PENDING_DATA -I . -I ../../platform/onion_omega2/utils/inc
+LDFLAGS = -lpthread
+
+TEST_SRC = test_pending_data.c
+PENDING_SRC = src/pending_data.c
+
+test_pending_data: $(TEST_SRC) $(PENDING_SRC)
+	$(CC) $(CFLAGS) -o $@ $(TEST_SRC) $(PENDING_SRC) $(LDFLAGS)
+
+run_test: test_pending_data
+	./test_pending_data
+
+.PHONY: run_test

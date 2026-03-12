@@ -1,0 +1,7 @@
+Package: DEDatalogger
+Version: 0.0.16-1
+Depends: libc, libpthread
+Source: package/DEDatalogger
+Section: utils
+Architecture: mipsel_24kc
+Description: Datalogger

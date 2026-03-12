@@ -1,0 +1,29 @@
+#!/bin/sh /etc/rc.common
+# DEDatalogger service for Onion Omega (OpenWrt)
+# Start after network (95) so WiFi/GSM can be used.
+# Usage: /etc/init.d/DEDatalogger start|stop|restart|enable|disable
+
+USE_PROCD=1
+START=95
+STOP=10
+
+BIN="/usr/bin/DEDatalogger"
+
+start_service() {
+	[ -x "$BIN" ] || {
+		echo "DEDatalogger: $BIN not found or not executable"
+		return 1
+	}
+	procd_open_instance
+	procd_set_param command "$BIN"
+	procd_set_param respawn 3600 5 5
+	# Uncomment next two lines to capture stdout/stderr in logread
+	# procd_set_param stdout 1
+	# procd_set_param stderr 1
+	procd_close_instance
+}
+
+stop_service() {
+	# procd handles kill; optional custom stop
+	killall DEDatalogger 2>/dev/null || true
+}

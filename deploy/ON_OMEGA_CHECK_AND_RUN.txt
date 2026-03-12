@@ -1,0 +1,19 @@
+# Commands to run ON THE OMEGA (SSH: root@192.168.10.10, password: admin@123)
+
+# 1) Check if the test dir and binary exist:
+ls -la /root/DEDatalogger_test/
+
+# 2) If "No such file or directory" or folder is empty:
+#    The binary was never deployed. On your PC you must:
+#    - Build in Eclipse (add ROOT_TEST_DEPLOY, build Debug)
+#    - Run: .\docker_build_and_deploy.ps1 -OmegaIP "192.168.10.10" -DeployOnly
+#    (from folder: ...\DE-Datalogger)
+
+# 3) Prepare the folder (run this on Omega so deploy has a target):
+mkdir -p /root/DEDatalogger_test/pending_data
+
+# 4) After deploying from PC, run the binary:
+/root/DEDatalogger_test/DEDatalogger
+
+# 5) If you see "not found" but the file exists (ls shows DEDatalogger):
+#    The binary may be wrong architecture. Rebuild for Omega (mipsel) in Eclipse and redeploy.

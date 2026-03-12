@@ -1,0 +1,13 @@
+{
+	"device_model": "DEV-DL-2022-01-MASTER",
+	"sw_version": {
+		"major": 1,
+		"minor": 0,
+		"patch": 3
+	},
+	"hw_version": {
+		"major": 1,
+		"minor": 1,
+		"patch": 0
+	}
+}

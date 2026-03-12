@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+environment/project/cdt.managedbuild.config.gnu.cross.exe.debug.1693321172/STAGING_DIR/delimiter=\:
+environment/project/cdt.managedbuild.config.gnu.cross.exe.debug.1693321172/STAGING_DIR/operation=append
+environment/project/cdt.managedbuild.config.gnu.cross.exe.debug.1693321172/STAGING_DIR/value=/home/innostech/openWRT/ToolChain/Onion/openwrt-sdk-ramips-mt76x8_gcc-7.3.0_musl.Linux-x86_64/staging_dir
+environment/project/cdt.managedbuild.config.gnu.cross.exe.debug.1693321172/append=true
+environment/project/cdt.managedbuild.config.gnu.cross.exe.debug.1693321172/appendContributed=true

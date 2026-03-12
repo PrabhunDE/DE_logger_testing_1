@@ -1,0 +1,36 @@
+
+config wifi-device 'radio0'
+	option type 'ralink'
+	option variant 'mt7628'
+	option country 'US'
+	option hwmode '11g'
+	option htmode 'HT40'
+	option channel 'auto'
+	option device_mode 'sta'
+	option op_mode 'preference'
+	option disabled '0'
+
+config wifi-iface 'ap'
+	option device 'radio0'
+	option mode 'ap'
+	option network 'lan'
+	option ifname 'ra0'
+	option ssid 'XXXX'
+	option encryption 'none'
+
+config wifi-iface 'sta'
+	option device 'radio0'
+	option mode 'sta'
+	option network 'wan1'
+	option ifname 'apcli0'
+	option led 'omega2:blue:wifi'
+	option ssid 'DLTD'
+	option key 'D@12345678'
+	option disabled '0'
+	option encryption 'psk2'
+
+config wifi-config
+	option key 'DLTD'
+	option ssid 'D@12345678'
+	option encryption 'psk'
+

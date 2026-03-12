@@ -1,0 +1,2 @@
+# Copy-paste on Omega to stop DEDatalogger and prepare /root/DEDatalogger_test (one-liner)
+/etc/init.d/DEDatalogger stop; killall DEDatalogger 2>/dev/null; mkdir -p /root/DEDatalogger_test/pending_data; echo "Done. Copy binary to /root/DEDatalogger_test/DEDatalogger then run: /root/DEDatalogger_test/DEDatalogger"

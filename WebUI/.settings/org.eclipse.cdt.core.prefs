@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+environment/project/0.675011048/STAGING_DIR/delimiter=\:
+environment/project/0.675011048/STAGING_DIR/operation=append
+environment/project/0.675011048/STAGING_DIR/value=/home/innostech/openWRT/ToolChain/OpenWrt-SDK-ramips-mt7688_gcc-4.8-linaro_uClibc-0.9.33.2.Linux-x86_64/staging_dir
+environment/project/0.675011048/append=true
+environment/project/0.675011048/appendContributed=true

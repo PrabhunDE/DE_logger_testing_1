@@ -1,0 +1,22 @@
+
+config interface 'loopback'
+	option ifname 'lo'
+	option proto 'static'
+	option ipaddr '127.0.0.1'
+	option netmask '255.0.0.0'
+
+config globals 'globals'
+	option ula_prefix 'fd83:d1fb:ae7f::/48'
+
+config interface 'wan'
+	option ifname 'eth0'
+	option proto 'static'
+	option ipaddr '192.168.10.10'
+	option netmask '255.255.255.0'
+	option gateway '192.168.10.1'
+	option dns '192.168.10.1'
+
+config interface 'wan1'
+	option ifname 'apcli0'
+	option proto 'dhcp'
+option igmp_snooping 1
